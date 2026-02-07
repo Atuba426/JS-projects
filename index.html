@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Progress Bar</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="progress-container">
+        <hr class="progress-bar-back" />
+        <hr class="progress-bar-front" />
+        <div class="step checked">
+          <i class="fas fa-check"></i>
+          <small>Start</small>
+        </div>
+
+        <div class="step">
+          <i class="fas fa-times"></i>
+        </div>
+        <div class="step">
+          <i class="fas fa-times"></i>
+        </div>
+        <div class="step">
+          <i class="fas fa-times"></i>
+        </div>
+        <div class="step">
+          <i class="fas fa-times"></i>
+        </div>
+      </div>
+
+      <button id="previous" class="btn">
+        <i class="fas fa-arrow-left"></i>
+      </button>
+      <button id="next" class="btn"><i class="fas fa-arrow-right"></i></button>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
